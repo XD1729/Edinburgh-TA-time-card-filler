@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="head"><h1 data-i18n="title">TA Time Card Filler</h1><button id="lang" class="small secondary" title="Language / 语言">中文</button></div>
+  <p class="hint" data-i18n="intro"></p>
+
+  <div class="row2">
+    <label><span data-i18n="assignment">Assignment</span>
+      <input id="assignment" placeholder="E279104" spellcheck="false">
+    </label>
+    <label><span data-i18n="timeType">Time Type</span>
+      <input id="timeType" placeholder="Guaranteed Hours" spellcheck="false">
+    </label>
+  </div>
+
+  <h2 data-i18n="lines">Weekly schedule</h2>
+  <div id="lines"></div>
+  <button id="add" class="secondary" data-i18n="addLine">+ Add line</button>
+
+  <datalist id="cats">
+    <option value="Demonstrating">
+    <option value="Development">
+    <option value="Lecturing">
+    <option value="Marking">
+    <option value="Other Work Types">
+    <option value="Preparation Time">
+    <option value="Research">
+    <option value="Teaching">
+    <option value="Tutor: Honours">
+    <option value="Tutoring">
+  </datalist>
+
+  <div class="actions">
+    <button id="run" class="primary" data-i18n="run">Fill current page</button>
+    <button id="stop" class="danger" data-i18n="stop">Stop</button>
+  </div>
+  <div id="status" class="status"></div>
+
+  <details>
+    <summary data-i18n="backup">Share / back up settings</summary>
+    <textarea id="json" rows="5" spellcheck="false"></textarea>
+    <div class="actions">
+      <button id="export" class="secondary" data-i18n="export">Show settings</button>
+      <button id="import" class="secondary" data-i18n="import">Load from box</button>
+    </div>
+  </details>
+
+  <div class="credit"><span data-i18n="author"></span> · <a id="coffee" class="coffee" href="https://buy.stripe.com/aFa8wR3WaaMJ2Mu7ffbQY02" target="_blank" rel="noopener noreferrer" data-i18n="coffee"></a></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
