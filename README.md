@@ -28,11 +28,10 @@ The interface is English by default; the **中文 / English** button at the top 
 
 ---
 
-# 中文说明
 
 ## 简介
 
-TA Time Card Filler 是一个 Chrome / Edge 浏览器扩展，用于按周排班自动填写 Oracle Fusion 中当月的 TA 工时卡。
+TA Time Card Filler 是一个 Chrome / Edge 浏览器扩展，用于按周自动填写 Oracle Fusion 中当月的 TA 工时卡。
 
 ## 安装
 

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-TA Time Card Filler ("the extension") is an independent tool by Doooong that helps University of Edinburgh teaching assistants fill in their monthly time card in Oracle Fusion from a weekly schedule.
+TA Time Card Filler ("the extension") is an independent tool that helps University of Edinburgh teaching assistants fill in their monthly time card in Oracle Fusion from a weekly schedule.
 
 ## What the extension handles
 
